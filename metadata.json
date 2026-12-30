@@ -1,0 +1,6 @@
+{
+  "name": "Pooja's Adventure — 3D Developer Portfolio",
+  "description": "An interactive 3D Temple Run-inspired developer portfolio for Pooja Nalakuravi featuring an endless runner game and six explorable 3D temple levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
